@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+    <meta name="theme-color"
+        content="#111318">
+
+    <title>Сімейний лад</title>
+
+    <!-- STYLES -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- MAIN APPLICATION -->
+    <div class="app">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="brand">
+
+                <div class="logo">
+                    ✦
+                </div>
+
+                <div>
+                    <h1>Сімейний лад</h1>
+
+                    <p>
+                        Маленькі кроки до великих бажань
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="pill" id="headpill">
+                Вхід
+            </div>
+
+        </header>
+
+
+        <!-- APPLICATION VIEW -->
+        <main id="appview"></main>
+
+    </div>
+
+
+    <!-- MODAL WINDOW -->
+    <div class="modalbg" id="modalbg">
+
+        <div class="modal" id="modal"></div>
+
+    </div>
+
+
+    <!-- =====================================
+         SUPABASE SDK
+         ===================================== -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+
+    <!-- =====================================
+         CORE STORAGE
+         ===================================== -->
+
+    <script src="js/storage.js"></script>
+
+
+    <!-- =====================================
+         USER INTERFACE
+         ===================================== -->
+
+    <script src="js/ui.js"></script>
+
+
+    <!-- =====================================
+         ECONOMY SYSTEM
+         ===================================== -->
+
+    <script src="js/economy.js"></script>
+
+
+    <!-- =====================================
+         REWARDS SYSTEM
+         ===================================== -->
+
+    <script src="js/rewards.js"></script>
+
+
+    <!-- =====================================
+         INSURANCE SYSTEM
+         ===================================== -->
+
+    <script src="js/insurance.js"></script>
+
+
+    <!-- =====================================
+         USER CABINETS
+         ===================================== -->
+
+    <script src="js/participant.js"></script>
+
+    <script src="js/parent.js"></script>
+
+    <script src="js/mixed.js"></script>
+
+
+    <!-- =====================================
+         AUTHENTICATION
+         Завантажується останнім
+         ===================================== -->
+
+    <script src="js/auth.js"></script>
+
+</body>
+</html>
